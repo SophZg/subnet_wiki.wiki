@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Home.md",
+            "file": "What is a subnet mask.md",
             "mode": "preview"
           }
         }
@@ -76,7 +76,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "What is a subnet mask.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "What is a subnet mask.md"
               }
             }
           },
@@ -126,6 +126,7 @@
   },
   "active": "af428967ed11e04a",
   "lastOpenFiles": [
+    "What is a subnet mask.md",
     "Home.md",
     "020 School/Fall 2021/F21 serveur windows/What is a subnet mask.md",
     "Linux Tutorial.md",
@@ -134,7 +135,6 @@
     "020 School/Fall 2021/F21 serveur windows/F21 Windows Serveur MOC.md",
     "020 School/Fall 2021/F21 serveur windows/F21 Windows Server Lab.md",
     "020 School/Fall 2021/F21 Reseaux locaux/F21 Resaux locaux class notes.md",
-    "020 School/Fall 2021/F21 Reseaux locaux/F21 Reseaux locaux labs.md",
-    "020 School/Fall 2021/F21 Reseaux locaux/F21 Reseaux Locaux MOC.md"
+    "020 School/Fall 2021/F21 Reseaux locaux/F21 Reseaux locaux labs.md"
   ]
 }
