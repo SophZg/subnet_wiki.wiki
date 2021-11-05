@@ -13,6 +13,6 @@
     "Invesco"
   ],
   "showUnsupportedFiles": true,
-  "newLinkFormat": "absolute",
+  "newLinkFormat": "relative",
   "useMarkdownLinks": true
 }
