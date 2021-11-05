@@ -1,0 +1,1165 @@
+.theme-dark {
+  --background-primary: #272b34;
+  --background-primary-alt: #20242b;
+  --background-secondary: #20242b;
+  --background-secondary-alt: #1a1e24;
+  --background-accent: #000;
+  --background-modifier-border: #424958;
+  --background-modifier-form-field: rgba(0, 0, 0, 0.3);
+  --background-modifier-form-field-highlighted: rgba(0, 0, 0, 0.22);
+  --background-modifier-box-shadow: rgba(0, 0, 0, 0.3);
+  --background-modifier-success: #539126;
+  --background-modifier-error: #3d0000;
+  --background-modifier-error-rgb: 61, 0, 0;
+  --background-modifier-error-hover: #470000;
+  --background-modifier-cover: rgba(0, 0, 0, 0.6);
+  --text-accent: #61afef;
+  --text-accent-hover: #69bafd;
+  --text-normal: #dcddde;
+  --text-muted: #888;
+  --text-faint: rgb(81, 86, 99);
+  --text-error: #e16d76;
+  --text-error-hover: #c9626a;
+  --text-highlight-bg: rgba(255, 255, 0, 0.4);
+  --text-selection: rgba(0, 122, 255, 0.2);
+  --text-on-accent: #dcddde;
+  --interactive-normal: #20242b;
+  --interactive-hover: #353b47;
+  --interactive-accent: #4c78cc;
+  --interactive-accent-rgb: 76, 120, 204;
+  --interactive-accent-hover: #5082df;
+  --scrollbar-active-thumb-bg: rgba(255, 255, 255, 0.2);
+  --scrollbar-bg: rgba(255, 255, 255, 0.05);
+  --scrollbar-thumb-bg: rgba(255, 255, 255, 0.1);
+  --panel-border-color: #18191e;
+
+  --gray-1: #5C6370;
+  --gray-2: #abb2bf;
+  --red: #e06c75;
+  --orange: #d19a66;
+  --green: #98c379;
+  --aqua: #56b6c2;
+  --purple: #c678dd;
+  --blue: #61afef;
+  --yellow: #e5c07b;
+}
+
+.theme-light {
+  --background-primary: #fafafa;
+  --background-primary-alt: #eaeaeb;
+  --background-secondary: #eaeaeb;
+  --background-secondary-alt: #dbdbdc;
+  --background-accent: #fff;
+  --background-modifier-border: #dbdbdc;
+  --background-modifier-form-field: #fff;
+  --background-modifier-form-field-highlighted: #fff;
+  --background-modifier-box-shadow: rgba(0, 0, 0, 0.1);
+  --background-modifier-success: #A4E7C3;
+  --background-modifier-error: #e68787;
+  --background-modifier-error-rgb: rgba(230, 135, 135);
+  --background-modifier-error-hover: #FF9494;
+  --background-modifier-cover: rgba(0, 0, 0, 0.8);
+  --text-accent: #1592ff;
+  --text-accent-hover: #2d9dff;
+  --text-normal: #383a42;
+  --text-muted: #8e8e90;
+  --text-faint: #999999;
+  --text-error: #e75545;
+  --text-error-hover: #f86959;
+  --text-highlight-bg: rgba(255, 255, 0, 0.4);
+  --text-selection: rgba(0, 122, 255, 0.15);
+  --text-on-accent: #f2f2f2;
+  --interactive-normal: #eaeaeb;
+  --interactive-hover: #dbdbdc;
+  --interactive-accent-rgb: 21, 146, 255;
+  --interactive-accent: #5871ef;
+  --interactive-accent-hover: #445bd1;
+  --scrollbar-active-thumb-bg: rgba(0, 0, 0, 0.2);
+  --scrollbar-bg: rgba(0, 0, 0, 0.05);
+  --scrollbar-thumb-bg: rgba(0, 0, 0, 0.1);
+  --panel-border-color: #dbdbdc;
+
+  --gray-1: #383a42;
+  --gray-2: #383a42;
+  --red: #e75545;
+  --green: #4ea24c;
+  --blue: #3d74f6;
+  --purple: #a625a4;
+  --aqua: #0084bc;
+  --yellow: #e35649;
+  --orange: #986800;
+}
+
+body {
+  -webkit-font-smoothing: auto;
+}
+
+.search-result-file-title {
+  color: var(--blue);
+}
+
+li {
+  padding-top: 0.5px;
+  padding-bottom: 0.5px;
+}
+
+.tag, .tag:hover {
+  color: var(--yellow);
+  background-color: var(--background-primary-alt);
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.markdown-preview-view .task-list-item-checkbox {
+  -webkit-appearance: none;
+  box-sizing: border-box;
+  border: 1px solid var(--text-muted);
+  border-radius: 2px;
+  position: relative;
+  width: 1.3em;
+  height: 1.3em;
+  margin: 0;
+  filter: none;
+  outline: none;
+  margin-right: 4px;
+  margin-bottom: 2px;
+  cursor: pointer;
+  vertical-align: baseline;
+}
+
+.markdown-preview-view .task-list-item-checkbox:checked {
+  border: none;
+  background-color: var(--interactive-accent);
+}
+
+.markdown-preview-view .task-list-item-checkbox:checked::before {
+  content: ' ';
+  position: absolute;
+  background-color: white;
+  left: 2px;
+  top: 2px;
+  right: 2px;
+  bottom: 2px;
+  -webkit-mask-image: url('data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 14 14\'%3E%3Cpolygon points=\'5.5 11.9993304 14 3.49933039 12.5 2 5.5 8.99933039 1.5 4.9968652 0 6.49933039\'%3E%3C/polygon%3E%3C/svg%3E');
+}
+
+.nav-file-title, .nav-folder-title {
+  display: flex;
+  align-items: baseline;
+  flex-direction: row;
+}
+
+.nav-file-title-content, .nav-folder-title-content {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  display: block;
+}
+
+.markdown-preview-view.is-readable-line-width .markdown-preview-section,
+.markdown-source-view.is-readable-line-width .CodeMirror {
+  max-width: 900px !important;
+  line-height: 26px;
+}
+
+blockquote {
+  margin: 20px 0;
+}
+
+body {
+  --font-monospace: 'Fira Code', 'Source Code Pro', monospace;
+}
+
+mjx-container[jax='CHTML'] {
+  text-align: left;
+  outline: none;
+  font-size: 20px;
+}
+
+.cm-s-obsidian pre.HyperMD-codeblock,
+.cm-s-obsidian span.cm-inline-code,
+.cm-s-obsidian span.cm-math:not(.cm-formatting-math-begin):not(.cm-formatting-math-end),
+.markdown-preview-view code {
+  color: inherit;
+}
+
+.cm-s-obsidian span.cm-inline-code,
+.cm-s-obsidian span.cm-math,
+.cm-s-obsidian span.hmd-fold-math-placeholder {
+  font-weight: 600;
+  font-style: normal;
+}
+
+.markdown-preview-view code {
+  vertical-align: text-top;
+  word-break: break-word;
+}
+
+.markdown-preview-section:not(:first-child) h1,
+.markdown-preview-section:not(:first-child) h2,
+.markdown-preview-section:not(:first-child) h3,
+.markdown-preview-section:not(:first-child) h4,
+.markdown-preview-section:not(:first-child) h5,
+.markdown-preview-section:not(:first-child) h6 {
+  margin-top: 40px !important;
+}
+
+h1, h2, h3, h4, h5, h6, strong, b, .view-header-title {
+  font-weight: 600;
+}
+
+.workspace > .workspace-split > .workspace-leaf:first-of-type:last-of-type .view-header {
+  border: none;
+}
+
+.status-bar, .side-dock.mod-right, .side-dock.mod-left {
+  border-color: var(--panel-border-color);
+  border-width: 1px;
+}
+
+.status-bar {
+  --bar-vertical-padding: 4px;
+  --bar-height: calc(22px + (var(--bar-vertical-padding) * 2));
+  line-height: 20px;
+  padding: 0 20px;
+  height: var(--bar-height);
+  max-height: var(--bar-height);
+  min-height: var(--bar-height);
+  overflow: hidden;
+}
+
+.status-bar-item {
+  margin: auto 0;
+}
+
+.status-bar-item > * {
+  padding-top: var(--bar-vertical-padding) !important;
+  padding-bottom: var(--bar-vertical-padding) !important;
+}
+
+.nav-file.is-active {
+  --background-secondary-alt: var(--interactive-accent);
+  --text-normal: #ffffff;
+}
+
+.nav-file:not(.is-active):hover .nav-file-title,
+.nav-folder:hover .nav-folder-content {
+  background-color: transparent;
+}
+
+.side-dock-plugin-panel-inner {
+  padding-left: 6px;
+}
+
+a,
+.markdown-preview-view .internal-link {
+  text-decoration: none;
+}
+
+a:hover,
+.markdown-preview-view .internal-link:hover {
+  text-decoration: underline;
+}
+
+.theme-dark :not(pre) > code[class*='language-'],
+.theme-dark pre[class*='language-'] {
+  background: var(--background-primary-alt);
+}
+
+.theme-light :not(pre) > code[class*='language-'],
+.theme-light pre[class*='language-'] {
+  background: var(--background-primary);
+  box-shadow: inset 0 0 0 1px var(--background-primary-alt);
+  border-radius: 4px;
+}
+
+.markdown-preview-view blockquote {
+  border-radius: 4px;
+}
+
+.markdown-preview-view .markdown-embed,
+.markdown-preview-view .file-embed {
+  margin: 0;
+  border-radius: 4px;
+}
+
+.theme-light .token.operator,
+.theme-light .token.entity,
+.theme-light .token.url,
+.theme-light .language-css .token.string,
+.theme-light .style .token.string {
+  background: transparent;
+}
+
+body:not(.is-grabbing) .nav-file:not(.is-active) .nav-file-title:hover,
+body:not(.is-grabbing) .nav-folder:not(.is-active) .nav-folder-title:hover {
+  --text-normal: var(--text-muted);
+  --background-secondary-alt: var(--background-secondary);
+}
+
+/* Source: https://github.com/AGMStudio/prism-theme-one-dark */
+
+code[class*='language-'],
+pre[class*='language-'] {
+  text-align: left !important;
+  white-space: pre !important;
+  word-spacing: normal !important;
+  word-break: normal !important;
+  word-wrap: normal !important;
+  line-height: 1.5 !important;
+  -moz-tab-size: 4 !important;
+  -o-tab-size: 4 !important;
+  tab-size: 4 !important;
+  -webkit-hyphens: none !important;
+  -moz-hyphens: none !important;
+  -ms-hyphens: none !important;
+  hyphens: none !important;
+}
+
+/* Code blocks */
+pre[class*='language-'] {
+  padding: 1em !important;
+  margin: .5em 0 !important;
+  overflow: auto !important;
+}
+
+/* Inline code */
+:not(pre) > code[class*='language-'] {
+  padding: .1em !important;
+  border-radius: .3em !important;
+  white-space: normal !important;
+}
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: var(--gray-1) !important;
+}
+
+.token.punctuation {
+  color: var(--gray-2) !important;
+}
+
+.token.selector,
+.token.tag {
+  color: var(--red) !important;
+}
+
+.token.property,
+.token.boolean,
+.token.number,
+.token.constant,
+.token.symbol,
+.token.attr-name,
+.token.deleted {
+  color: var(--orange) !important;
+}
+
+.token.string,
+.token.char,
+.token.attr-value,
+.token.builtin,
+.token.inserted {
+  color: var(--green) !important;
+}
+
+.token.operator,
+.token.entity,
+.token.url,
+.language-css .token.string,
+.style .token.string {
+  color: var(--aqua) !important;
+}
+
+.token.atrule,
+.token.keyword {
+  color: var(--purple) !important;
+}
+
+.token.function,
+.token.macro.property {
+  color: var(--blue) !important;
+}
+
+.token.class-name {
+  color: var(--yellow) !important;
+}
+
+.token.regex,
+.token.important,
+.token.variable {
+  color: var(--purple) !important;
+}
+
+.token.important,
+.token.bold {
+  font-weight: bold !important;
+}
+
+.token.italic {
+  font-style: italic !important;
+}
+
+.token.entity {
+  cursor: help !important;
+}
+
+pre.line-numbers {
+  position: relative !important;
+  padding-left: 3.8em !important;
+  counter-reset: linenumber !important;
+}
+
+pre.line-numbers > code {
+  position: relative !important;
+}
+
+.line-numbers .line-numbers-rows {
+  position: absolute !important;
+  pointer-events: none !important;
+  top: 0 !important;
+  font-size: 100% !important;
+  left: -3.8em !important;
+  width: 3em !important; /* works for line-numbers below 1000 lines */
+  letter-spacing: -1px !important;
+  border-right: 0 !important;
+
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+  user-select: none !important;
+}
+
+.line-numbers-rows > span {
+  pointer-events: none !important;
+  display: block !important;
+  counter-increment: linenumber !important;
+}
+
+.line-numbers-rows > span:before {
+  content: counter(linenumber) !important;
+  color: var(--syntax-gray-1) !important;
+  display: block !important;
+  padding-right: 0.8em !important;
+  text-align: right !important;
+}
+
+
+
+
+
+/* .. 2. Custom CSS Section */
+/* .... 2.1 Bullet Points */
+/* ...... 2.1.1 Bullet Point Relationship Lines -- https://forum.obsidian.md/t/meta-post-common-css-hacks/1978/2 */
+.cm-hmd-list-indent .cm-tab, ul ul { position: relative; }
+.cm-hmd-list-indent .cm-tab::before, ul ul::before {
+ content:'';
+ border-left: 1px solid rgba(83, 154, 167, 0.5);
+ position: absolute;
+}
+.cm-hmd-list-indent .cm-tab::before { left: 0; top: -5px; bottom: -4px; 
+}
+ul ul::before { left: -11px; top: 0; bottom: 0; 
+} 
+
+/* ...... 2.1.2 tasklist (preview) indentation lines correction -- https://forum.obsidian.md/t/bullet-lines-in-css-for-checkboxes/6262/3 */
+.contains-task-list::before { left: 10px ; }
+/* ...... 2.1.3 Better Bullet Points In Edit Mode https://forum.obsidian.md/t/clutter-free-edit-mode/6791/30 */
+div:not(.CodeMirror-activeline)>.CodeMirror-line span.cm-formatting-list-ul {
+  color: transparent;
+  position: relative;
+}
+div:not(.CodeMirror-activeline)>.CodeMirror-line span.cm-formatting-list-ul:after {
+  content: "•";
+  position: absolute;
+  top: -6px;
+  left: 4px;
+  color: rgba(83, 154, 167, 0.5);
+  font-family: sans-serif;
+  font-size: 22px;
+}
+/* ...... 2.1.4 Bullet points in preview -- https://discord.com/channels/686053708261228577/702656734631821413/772094128832905226 */
+ul,
+ul ul,
+ol ul,
+ul ul ul,
+ol ul ul {
+  list-style: none;
+}
+li > p {
+  display: inline-block;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+ul li:not(.task-list-item)::before {
+  content: '•';
+  color: rgba(49, 191, 216, 0.555);
+  display: inline-block;
+  width: 1em;
+  margin-left: -1.15em;
+  padding: 0;
+  font-weight: bold;
+  text-shadow: 0 0 0.5em  rgba(55, 215, 243, 0.555);
+}
+ul ul li:not(.task-list-item)::before {
+  content: '•';
+}
+ul ul ul li:not(.task-list-item)::before {
+  content: '•';
+}
+/* ...... 2.1.5 Bullet List Boxing -- https://discord.com/channels/686053708261228577/702656734631821413/784610806561636413 */
+/* 
+* { list-style: none;}
+ul li:not(.task-list-item) {
+  margin-left: 15px;
+  position: relative;
+  padding-left: 5px;
+  padding: 5px;
+  list-style-position: ;
+  border-left: 5px solid var(--faded-aqua);
+  box-shadow: 0 0 0 0.5px var(--bright-aqua);
+  border-radius: 10px;
+}
+ol {
+  counter-reset: cupcake;
+  padding-left: 5px;
+}
+ol li {
+  counter-increment: cupcake;
+  margin-left: 15px;
+  position: relative;
+  padding-left: 5px;
+  list-style-position: inside;
+  border-left: 5px solid var(--faded-aqua);
+  box-shadow: 0 0 0 0.5px var(--bright-aqua);
+  border-radius: 10px;
+}
+ol li:before {
+  content: counters(cupcake, '.') '  ';
+  color: var(--bright-green);
+  font-weight: bold;
+  display: inline-block;
+  white-space: pre;
+}
+.markdown-preview-view .collapse-indicator {
+  margin-left: -46px;
+  padding: 0 18px;
+}
+.markdown-preview-view .heading-collapse-indicator {
+  margin-left: -25px;
+  padding: 0 8px;
+}
+div.heading-collapse-indicator.collapse-indicator.collapse-icon:hover{
+  color: var(--text-accent);
+}
+.markdown-preview-section:not(.is-collapsed) svg.right-triangle{
+  color: var(--text-accent);
+}
+div.collapsible-item-collapse.collapse-icon{
+  color: var(--text-accent);
+} */
+/* .... 2.2 File Navigation Pane */
+/* ...... 2.2.1 Relationship lines for the folder levels in file navigation: https://forum.obsidian.md/t/meta-post-common-css-hacks/1978/112 */
+./* outliner for the outline */
+.outline-heading-children{
+    border-left: 1px solid rgba(83, 154, 167, 0.35);
+    border-radius:0 0px 0px 0;
+    transition:all 0.5s ease-in-out;
+  }
+  .outline-heading-children:hover{
+    border-left-color:rgba(83, 154, 167, 0.55);
+  }
+  /* outliner for the file and folders */
+  .nav-folder,.nav-file{
+    margin:0 !important;
+    border-left: 1px solid rgba(83, 154, 167, 0.35);
+  }
+  
+/* ...... 2.2.2 Custom icons differing files and folders: https://discordapp.com/channels/686053708261228577/702656734631821413/755293685046050896 */
+/* Emoji */
+/*.nav-file-title-content::before { content: '🗒 '; }
+.nav-folder-title-content::before { content: '📂 '; }
+*/
+
+/* Flat font */
+/* Requires: https://icomoon.io/#icons-icomoon/liga-font */
+/*
+.nav-folder-children .nav-file-title-content:first-child::before {
+  content: "\e924  ";
+  font-family: "IcoMoon-Free";
+}
+.nav-folder-children .nav-folder-title-content::before {
+  content: "\e930  ";
+  font-family: "IcoMoon-Free";
+}
+*/
+
+/* .... 2.3 Clutter Free Mode */
+/* ...... 2.3.1 Make subtler folding gutter arrows -- https://forum.obsidian.md/t/meta-post-common-css-hacks/1978/10 */
+.CodeMirror-foldgutter-folded:after,
+.CodeMirror-foldgutter-open:after {
+  opacity: 0.5;
+  font-size: 60%;
+  color: var(--text-faint);
+}
+.CodeMirror-foldgutter-folded:hover:after,
+.CodeMirror-foldgutter-open:hover:after {
+  opacity: 1;
+}
+.CodeMirror-foldgutter-folded:after {
+  content: "\25BA";
+}
+.CodeMirror-foldgutter-open:after {
+  content: "\25BC";
+}
+
+
+/* ...... 2.3.2 Hide Block Reference ID's -- https://discord.com/channels/686053708261228577/716028884885307432/769267134114037871 */
+div:not(.CodeMirror-activeline) > .CodeMirror-line span.cm-blockid {
+  visibility: hidden;
+}
+.cm-blockid::first-letter
+{
+  visibility: visible;
+  font-weight: 800;
+}
+/* ...... 2.3.3 Shortened Url Links -- https://forum.obsidian.md/t/hide-or-truncate-urls-in-editor-using-css/359/3 */
+div:not(.CodeMirror-activeline) > .CodeMirror-line .cm-string.cm-url:not(.cm-formatting) {
+  font-size: 0;
+}
+div:not(.CodeMirror-activeline) > .CodeMirror-line .cm-string.cm-url:not(.cm-formatting)::after {
+  content: '🔗';
+  font-size: 1rem;
+}
+/* ...... 2.3.4 highlight (==) not visible anymore if not active line -- https://forum.obsidian.md/t/meta-post-common-css-hacks/1978/221 */
+div:not(.CodeMirror-activeline) > .CodeMirror-line .cm-formatting-highlight.cm-highlight {
+  font-size: 1em;
+  color: transparent;
+}
+/* .... 2.4 Font Formatting */
+/* ...... 2.4.1 Make Mathjax Font Larger */
+.MJX-TEX {
+  font-size: 180%;
+}
+
+/* ...... 2.4.2 Hyphenation & Justification     https://forum.obsidian.md/t/meta-post-common-css-hacks/1978/25 */
+/*
+.cm-s-obsidian, .markdown-preview-view {
+    text-align: justify;
+    hyphens: auto;
+*/
+
+/* ...... 2.4.3 Stylish Block Quotes -- https://forum.obsidian.md/t/meta-post-common-css-hacks/1978/39 */
+blockquote:before {
+  font: 14px/20px italic Times, serif;
+  content: "“";
+  color: var(--faded-purple);
+  font-size: 3em;
+  line-height: 0.1em;
+  vertical-align: -0.4em;
+}
+blockquote p {
+  display: inline;
+}
+/* ...... 2.4.4 General Font Formatting */
+/*
+b, strong, .cm-s-obsidian .cm-strong{
+  color: var(--bright-red) !important;
+}
+i, em, span.cm-em {
+  color: var(--bright-green) !important;
+}
+u {
+  color: var(--bright-purple) !important;
+}
+del {
+  color: var(--gray);
+}
+sup, sub {
+  color: var(--neutral-yellow);
+}
+*/
+
+/* .... 2.5 Graph Formatting */
+/* ...... 2.5.1 Graph View CSS -- https://discordapp.com/channels/686053708261228577/702656734631821413/760488978691784705 */
+/*  background of graph view pane*/
+/* graph css  */
+/*
+.theme-dark .graph-view.color-arrow {
+color: #5cc863;
+}
+.theme-dark .graph-view.color-fill-tag {
+    color: #440154;
+}
+.theme-dark .graph-view.color-fill-attachment {
+    color: #277f8e;
+}
+*/
+
+/*  color for  texts */
+.graph-view.color-text {
+  /*color: var(--orange-2);*/
+  color: var(--text-muted) !important;
+}
+
+/*  color for the empty nodes aka links */
+.theme-dark .graph-view.color-fill-unresolved {
+    color: #ec3443fb; 
+}
+.theme-light .graph-view.color-fill-unresolved {
+  color: #e00a0ad2 ; 
+}
+
+/*  color for the node */
+.theme-dark .graph-view.color-fill {
+    color: #fcf601;
+}
+.theme-light .graph-view.color-fill{
+  color: #2b879c81;
+}
+/*  color for the lines connecting nodes */
+.graph-view.color-line {
+    color:  #267c8f;
+}
+
+/*    hover */
+/*   color for texts when hover */
+.graph-view.color-fill-highlight {
+    color: #278196;
+}
+/*  color for line when hovered */
+.graph-view.color-line-highlight {
+    color: #5dbcd2;
+}
+/*   color for the circle stroke when hovered */
+.graph-view.color-circle {
+  color: #69fafd;;
+  width: 10px;
+}
+
+
+/*tag  */
+.graph-view.color-fill-tag {
+  color: #95fb32 !important; /* fdbe38  #ffff00*/
+  opacity: 1.0;
+}
+
+/* attachment*/
+.graph-view.color-fill-attachment {
+  color: #abb2bf6b !important;
+  opacity: 1.0;
+}
+
+/* .... 2.6 Image Manipulation */
+/* ...... 2.6.1 Image Hover Grow -- https://forum.obsidian.md/t/meta-post-common-css-hacks/1978/29 */
+.markdown-preview-view img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+  transition: transform 0.25s ease;
+}
+/*   margin-top: 20pt;
+  margin-bottom: 20pt; */
+
+.markdown-preview-view img:hover {
+  -webkit-transform: scale(1.8);
+  transform: scale(2);
+}
+/* .... 2.7 Check Boxes */
+/* ...... 2.7.1 Nicer Round Checkboxes -- https://forum.obsidian.md/t/meta-post-common-css-hacks/1978/34 */
+/*Since the contents of the element are transparent, to check/uncheck a checkbox, 
+place your cursor right after it, Press left arrow once, then press backspace, type ‘x’.
+*/
+input[type="checkbox"],
+.cm-formatting-task {
+  -webkit-appearance: none;
+  appearance: none;
+  border-radius: 50%;
+  border: 1px solid var(--text-faint);
+  padding: 0;
+  vertical-align: top;
+}
+.cm-s-obsidian span.cm-formatting-task {
+  color: transparent;
+  width: 1.25em !important;
+  height: 1.25em;
+  display: inline-block;
+}
+input[type="checkbox"]:focus {
+  outline: 0;
+}
+input[type="checkbox"]:checked,
+.cm-formatting-task.cm-property {
+  background-color: var(--text-accent-hover);
+  border: 1px solid var(--text-accent-hover);
+  background-position: center;
+  background-size: 70%;
+  background-repeat: no-repeat;
+  background-image: url('data:image/svg+xml; utf8, <svg width="12px" height="10px" viewBox="0 0 12 8" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-4.000000, -6.000000)" fill="%23ffffff"><path d="M8.1043257,14.0367999 L4.52468714,10.5420499 C4.32525014,10.3497722 4.32525014,10.0368095 4.52468714,9.8424863 L5.24777413,9.1439454 C5.44721114,8.95166768 5.77142411,8.95166768 5.97086112,9.1439454 L8.46638057,11.5903727 L14.0291389,6.1442083 C14.2285759,5.95193057 14.5527889,5.95193057 14.7522259,6.1442083 L15.4753129,6.84377194 C15.6747499,7.03604967 15.6747499,7.35003511 15.4753129,7.54129009 L8.82741268,14.0367999 C8.62797568,14.2290777 8.3037627,14.2290777 8.1043257,14.0367999"></path></g></g></svg>');
+} 
+/** ...... 2.7.2 Animated Check Boxes -- https://github.com/TriDiamond/Obsidian-Obsidianite/blob/82207bed4313ee0e6f0bb1fd59b04129408018f5/obsidian.css#L463 */
+
+.contains-task-list .task-list-item .contains-task-list {
+  padding-inline-start: 5px;
+}
+
+.contains-task-list .task-list-item ul.contains-task-list::before {
+  left: -46px !important;
+  border-width: 2px;
+}
+
+.contains-task-list .task-list-item {
+  position: relative;
+  vertical-align: middle;
+  box-sizing: border-box;
+  padding-left: 30px;
+}
+
+.contains-task-list .task-list-item input[type='checkbox'] {
+  position: absolute;
+  top: 4px;
+  left: -23px;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  opacity: 0;
+  z-index: 10;
+}
+
+.markdown-preview-view .list-collapse-indicator {
+  margin-left: -80px !important;
+  box-sizing: border-box;
+}
+
+.contains-task-list .task-list-item::before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: -25px;
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  justify-content: center;
+  border: 2px solid #458588;
+  margin-right: 15px;
+  border-radius: 10px;
+  transition: all 0.3s;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+.contains-task-list .is-checked.task-list-item::before {
+  border: 10px solid #b16286;
+  animation: bounce 300ms;
+}
+
+.contains-task-list .is-checked.task-list-item::after {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: -21px;
+  border-right: 3px solid transparent;
+  border-bottom: 3px solid transparent;
+  transform: rotate(45deg);
+  transform-origin: 0% 100%;
+  animation: checked-box 125ms 250ms forwards;
+  z-index: 5;
+}
+
+.markdown-preview-view ul > li.task-list-item.is-checked {
+  text-decoration: line-through !important;
+  color: #928374 !important;
+}
+
+.markdown-preview-view ul > li.task-list-item.is-checked ul > li:not(.is-checked) {
+  text-decoration: none !important;
+  color: var(--text-normal) !important;
+}
+
+@keyframes checked-box {
+  0% {
+    width: 0;
+    height: 0;
+    border-color: #FFFFFF;
+    transform: translate(0, 0) rotate(45deg);
+  }
+  33% {
+    width: 4px;
+    height: 0;
+    border-color: #FFFFFF;
+    transform: translate(0, 0) rotate(45deg);
+  }
+  100% {
+    width: 4px;
+    height: 8px;
+    border-color: #FFFFFF;
+    transform: translate(0, -8px) rotate(45deg);
+  }
+}
+
+@keyframes bounce {
+  0% {
+    border-width: 2px;
+  }
+  33% {
+    border-width: 4px;
+  }
+  100% {
+    border-width: 10px;
+  }
+}
+/* .... 2.8 Tags */
+/* ...... 2.8.1 Tag Pills -- https://forum.obsidian.md/t/meta-post-common-css-hacks/1978/72 */
+.tag:not(.token) {
+    background-color: #076678;
+    border: none;
+    color: white;
+    font-size: 14px;
+    padding: 0px 8px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    margin: 0px 0px;
+    cursor: pointer;
+    border-radius: 14px;
+    font-weight: bold;
+}
+.tag:not(.token):hover {
+color: #fb483469 !important;
+background-color: #fb483469;
+}
+/*==============================================*/
+.tag[href^="#📥️"] {
+background-color: var( --interactive-normal);
+color: #var( --interactive-normal) !important;
+}
+.tag[href^="#🌱️"] {
+background-color: #427b58;
+color: #427b58 !important;
+}
+.tag[href^="#🌞️"] {
+background-color: #427b58;
+color: #427b58 !important;
+}
+.tag[href^="#🌲️"] {
+background-color: #427b58;
+color: #427b58 !important;
+}
+.tag[href^="#✏"] {
+background-color: #076678;
+color: #076678 !important;
+}
+/*==============================================*/
+.tag[href^="#✅️"] {
+background-color: #fe8019;
+color: #fe8019 !important;
+}
+.tag[href^="#🗺️"] {
+background-color: #fabd2f;
+color: #fabd2f !important;
+}
+.tag[href^="#⚙️"] {
+background-color: var(--text-faint);
+color: var(--text-faint) !important;
+}
+.tag[href^="#❗️"] {
+background-color: var(--background-secondary-alt);
+color: var(--background-secondary-alt) !important;
+}
+
+/* .... 2.9 [[Link]] Modification */
+/* ...... 2.9.1 Bigger Link Hover Popup Preview -- https://forum.obsidian.md/t/meta-post-common-css-hacks/1978/175 */
+.popover.hover-popover {
+  transform: scale(0.8); /* makes the content smaller */
+  max-height: 800px;
+  min-height: 50px;
+  width: 700px;
+  overflow: overlay; /* new added */
+}
+.popover.hover-popover .markdown-embed  {
+  height: 100%;
+}
+.popover.hover-popover.is-loaded .markdown-embed .markdown-embed-content .markdown-preview-view{
+padding: 10px 10px 10px 16px; /*16px  two pop magin */
+}
+/* ...... 2.10.1 Calendar Plugin CSS */
+/*
+.container {
+  --color-background-heading: transparent;
+
+  --color-background-day: transparent;
+  --color-background-day-empty: var(--background-secondary-alt);
+  --color-background-day-active: var(--interactive-accent);
+  --color-background-day-hover: var(--interactive-hover);
+
+  --color-dot: var(--text-muted);
+
+  --color-text-heading: var(--text-normal);
+  --color-text-day: var(--text-normal);
+  --color-text-today: var(--text-accent);
+}
+*/
+/* .... 2.11 Heading Formatting */
+/* ...... 2.11.1 Heading Under Gradient Line -- https://github.com/TriDiamond/Obsidian-Obsidianite */
+
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6 {
+ 
+  position: relative;
+}
+.markdown-preview-view h1:after,
+.markdown-preview-view h2:after,
+.markdown-preview-view h3:after,
+.markdown-preview-view h4:after,
+.markdown-preview-view h5:after,
+.markdown-preview-view h6:after {
+  position: absolute;
+  content: '';
+  height: 1px;
+  width: 35%;
+  left: 0;
+  bottom: -0.2rem;
+  background-image: linear-gradient(to right,  #458588, #282828) ;
+  opacity: 1;
+}
+
+/* ...... 2.11.2 Emoji Orientation in Andy Mode Headers -- https://discord.com/channels/686053708261228577/702656734631821413/775900471406624768 */
+body.plugin-sliding-panes-rotate-header .workspace > .mod-root .view-header {
+  text-orientation: sideways;
+}
+
+
+/* .... 2.12 Horizontal Rule Formatting */
+/* ...... 2.12.1 Aesthetic Horizontal Rule -- https://github.com/TriDiamond/Obsidian-Obsidianite */
+
+.markdown-preview-view hr {
+    margin-block-start: 4em;
+    margin-block-end: 4em;
+    border: none;
+    height: 1px;
+    background-image: linear-gradient(to right, #282828, #69fafd, #282828);
+  }
+  
+  .markdown-preview-view hr::after {
+    content: '§';
+    display: inline-block;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(60deg);
+    transform-origin: 50% 50%;
+    padding: 0.5rem;
+    color:  #44cfd1fd;
+    background-color: var (--background-modifier-border);
+  }
+  
+/* ...... 2.13.1 Page Break -- https://gist.github.com/liamcain/81679412643690a7cdd13dff4dc909ce */
+@media print {
+  /* pagebreak before all ## headings */
+  h2 {
+    page-break-before: always;
+  }
+
+  h3,
+  h4 {
+    page-break-after: avoid;
+  }
+
+  pre,
+  blockquote {
+    page-break-inside: avoid;
+  }
+
+  /* use double <hr> ('---') to indicate a page break */
+  hr + hr {
+    page-break-before: always;
+    visibility: hidden;
+  }
+
+  :not(hr) + hr {
+    visibility: hidden;
+  }
+
+  :not(hr) + hr + :not(hr):not(h2) {
+    border-top: 1px solid black;
+    padding-top: 2em;
+  }
+}
+/* ...... 2.14.1 Banded Table Rows -- https://discord.com/channels/686053708261228577/702656734631821413/777106171948564500 */
+table {
+  padding: 0;
+  word-break: initial;
+}
+
+table tr {
+  border-top: 1px solid #cccccc;
+  margin: 0;
+  padding: 0;
+}
+
+table tr:nth-child(2n) {
+  background-color:  #3c3836;;
+}
+
+table tr th {
+  font-weight: bold;
+  border: 1px solid #cccccc;
+  text-align: left;
+  margin: 0;
+  padding: 6px 13px;
+}
+
+table tr td {
+  border: 1px solid #cccccc;
+  text-align: left;
+  margin: 0;
+  padding: 6px 13px;
+}
+
+table tr th:first-child,
+table tr td:first-child {
+  margin-top: 0;
+}
+
+table tr th:last-child,
+table tr td:last-child {
+  margin-bottom: 0;
+}
+/* .... 2.15 Custom HTML Elements */
+/* ...... 2.15.1 aside format -- https://discord.com/channels/686053708261228577/707816848615407697/784964375806083124 */
+aside {
+    width: 40%;
+    padding-left: .5rem;
+    margin-left: 1rem;
+    margin-top: .5rem;
+    float: right;
+    box-shadow: inset 5px 0 5px -5px  #076678;;
+    font-style: italic;
+    color:  #076678;;
+  }
+  
+  aside > p {
+    margin: .5rem;
+  }
+  /* ...... 2.15.2 Buttons -- https://discord.com/channels/686053708261228577/744933215063638183/784289179328708648 */
+  .date_button_today {
+    background-color: #8ec07c;
+    font-weight: bold;
+    margin-right: 0%;
+  }
+  .date_button_today:hover {
+    background-color: #427b58;
+  }
+  .date_button {
+    background-color:  #3c3836;
+  }
+  .date_button:hover {
+    background-color: #665c54;
+  }
+  
+

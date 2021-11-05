@@ -1,0 +1,140 @@
+{
+  "main": {
+    "id": "0359dcc1ad90ee8c",
+    "type": "split",
+    "children": [
+      {
+        "id": "af428967ed11e04a",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "020 School/Fall 2021/F21 serveur windows/What is a subnet mask.md",
+            "mode": "preview"
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "479068343337f62d",
+    "type": "split",
+    "children": [
+      {
+        "id": "6f2159a4beacf074",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3262f98cb7b1049e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "15d8b3e6e53238b8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#🗺️",
+                "matchingCase": true,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "a0f4b82ce3bc45e1",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 569.5
+  },
+  "right": {
+    "id": "b32a077af04879b2",
+    "type": "split",
+    "children": [
+      {
+        "id": "1c9c2aacb2bc0847",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "128840f665712b16",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "020 School/Fall 2021/F21 serveur windows/What is a subnet mask.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "65c20673d1cef687",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "c64a5a9dbbc1f512",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "020 School/Fall 2021/F21 serveur windows/What is a subnet mask.md"
+              }
+            }
+          },
+          {
+            "id": "3ca320f6ae6c0ec2",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {}
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 177.5,
+    "collapsed": true
+  },
+  "active": "af428967ed11e04a",
+  "lastOpenFiles": [
+    "020 School/Fall 2021/F21 serveur windows/What is a subnet mask.md",
+    "Linux Tutorial.md",
+    "020 School/Fall 2021/F21 serveur windows/Intra.md",
+    "020 School/Fall 2021/F21 serveur windows/F21 Windows Serveur Notes.md",
+    "020 School/Fall 2021/F21 serveur windows/F21 Windows Serveur MOC.md",
+    "020 School/Fall 2021/F21 serveur windows/F21 Windows Server Lab.md",
+    "020 School/Fall 2021/F21 Reseaux locaux/F21 Resaux locaux class notes.md",
+    "020 School/Fall 2021/F21 Reseaux locaux/F21 Reseaux locaux labs.md",
+    "020 School/Fall 2021/F21 Reseaux locaux/F21 Reseaux Locaux MOC.md",
+    "020 School/Fall 2021/F21 Reseaux locaux/F21 Reseaux locaux part 2 Notes.md"
+  ]
+}

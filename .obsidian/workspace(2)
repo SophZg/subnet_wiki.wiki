@@ -1,0 +1,180 @@
+{
+  "main": {
+    "id": "28705c581b2da291",
+    "type": "split",
+    "children": [
+      {
+        "id": "9bbe590ae70c7612",
+        "type": "leaf",
+        "active": true,
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "School/W21 Infra& Reseau WindowsServerExam.md",
+            "mode": "source"
+          }
+        }
+      },
+      {
+        "id": "c156f215742e18c2",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "Obsidian tutorial/Zettelkasten ID.md",
+            "mode": "source"
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "41321ea93d9a9ce6",
+    "type": "split",
+    "children": [
+      {
+        "id": "97ea8a2bca8bd0d9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9c1e3f6fd18d0e4e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "1595a09e29b54e94",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#Programming",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "05888b3bcb98a1d3",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 276.5
+  },
+  "right": {
+    "id": "5f947f550bf29096",
+    "type": "split",
+    "children": [
+      {
+        "id": "9f71850c91832884",
+        "type": "tabs",
+        "dimension": 73.47480106100795,
+        "children": [
+          {
+            "id": "5c6a187db490758d",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {}
+            }
+          },
+          {
+            "id": "cf87ade04cfffc40",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "School/W21 Infra& Reseau WindowsServerExam.md",
+                "options": {
+                  "collapse-filter": false,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": false,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": false,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.3894409769086437,
+                  "close": true
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "94c8e875174f75c0",
+        "type": "tabs",
+        "dimension": 26.525198938992045,
+        "children": [
+          {
+            "id": "a9cc1e8cd66416f7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "School/W21 Infra& Reseau WindowsServerExam.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              }
+            }
+          },
+          {
+            "id": "494712ddf561343e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 295.5
+  },
+  "lastOpenFiles": [
+    "School/W21 Infra& Reseau WindowsServerExam.md",
+    "School/W21 Infrastructure et Reseaux.md",
+    "020 School MOC.md",
+    "000 INDEX.md",
+    "030 Interests MOC.md",
+    "090 Tree of Knowledge.md",
+    "School/W21 Object Oriented Programming.md",
+    "School/W21 Outils et Carriere MOC.md",
+    "School/W21 Outils & Carriere Mi-Session.md",
+    "School/W21 Outils & Carriere Labo1.md"
+  ]
+}

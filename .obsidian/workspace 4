@@ -1,0 +1,187 @@
+{
+  "main": {
+    "id": "28705c581b2da291",
+    "type": "split",
+    "children": [
+      {
+        "id": "ce69c72ffdd7e6fd",
+        "type": "leaf",
+        "active": true,
+        "state": {
+          "type": "pdf",
+          "state": {
+            "file": "School/--uploads/Projet Intra instructions.pdf"
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "41321ea93d9a9ce6",
+    "type": "split",
+    "children": [
+      {
+        "id": "97ea8a2bca8bd0d9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9c1e3f6fd18d0e4e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "1595a09e29b54e94",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#Programming",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "05888b3bcb98a1d3",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 332.5
+  },
+  "right": {
+    "id": "5f947f550bf29096",
+    "type": "split",
+    "children": [
+      {
+        "id": "9f71850c91832884",
+        "type": "tabs",
+        "dimension": 73.47480106100795,
+        "children": [
+          {
+            "id": "5c6a187db490758d",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {}
+            }
+          },
+          {
+            "id": "cf87ade04cfffc40",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "School/--uploads/Projet Intra instructions.pdf",
+                "options": {
+                  "collapse-filter": false,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": false,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": false,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.3894409769086437,
+                  "close": true
+                }
+              }
+            }
+          },
+          {
+            "id": "d85d83f4064ff49e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "School/--uploads/Projet Intra instructions.pdf"
+              }
+            }
+          },
+          {
+            "id": "7746d8f147bc2e0c",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {}
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "94c8e875174f75c0",
+        "type": "tabs",
+        "dimension": 26.525198938992045,
+        "children": [
+          {
+            "id": "a9cc1e8cd66416f7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "School/--uploads/Projet Intra instructions.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              }
+            }
+          },
+          {
+            "id": "494712ddf561343e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 345
+  },
+  "lastOpenFiles": [
+    "School/--uploads/Projet Intra instructions.pdf",
+    "090 Tree of Knowledge.md",
+    "030 Interests MOC.md",
+    "School/Python MOC.md",
+    "School/W21 Object Oriented Programming.md",
+    "020 School MOC.md",
+    "School/W21 OOP Projet Intra.md",
+    "School/W21 Outils et Carriere MOC.md",
+    "100 Projects MOC.md",
+    "School/W21 Outils & Carriere Mi-Session.md"
+  ]
+}

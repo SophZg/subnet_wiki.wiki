@@ -1,0 +1,17 @@
+{
+  "obsidianCss": false,
+  "alwaysUpdateLinks": true,
+  "fileSortOrder": "alphabetical",
+  "spellcheck": true,
+  "attachmentFolderPath": "./--uploads",
+  "foldHeading": true,
+  "newFileLocation": "current",
+  "foldIndent": true,
+  "spellcheckDictionary": [
+    "szhang",
+    "sophie",
+    "Invesco"
+  ],
+  "showUnsupportedFiles": true,
+  "newLinkFormat": "absolute"
+}
